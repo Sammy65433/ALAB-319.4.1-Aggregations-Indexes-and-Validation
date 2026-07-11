@@ -1,12 +1,14 @@
-import mongoose from 'mongoose';
+import mongoose from "mongoose";
 
 const gradeSchema = new mongoose.Schema({
-    scores: [
-        {
-            type: { type: String },
-            scores: { type: Number }
+    scores: [{
+        type: {
+            type: String
+        },
+        score: {
+            type: Number
         }
-    ],
+    }],
     class_id: {
         type: Number,
         required: true
@@ -15,6 +17,6 @@ const gradeSchema = new mongoose.Schema({
         type: Number,
         required: true
     }
-})
+});
 
-export default mongoose.model("grade", gradeSchema, "grades");
+export default mongoose.model("Grade", gradeSchema, "grades");
